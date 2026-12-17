@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBMS Group 13</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #e5e7eb;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #263247;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            min-height: 65vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 50px 20px;
+            background: radial-gradient(circle, #172c49, #0b1120 70%);
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 6vw, 60px);
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 750px;
+            color: #cbd5e1;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background: #0284c7;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 55px 25px;
+        }
+
+        h2 {
+            color: #38bdf8;
+            margin-bottom: 20px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #172033;
+            padding: 25px;
+            border: 1px solid #293a52;
+            border-radius: 12px;
+        }
+
+        .card h3 {
+            color: #7dd3fc;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #263247;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>DBMS GROUP 13</h2>
+    <nav>
+        <a href="#about">Giới thiệu</a>
+        <a href="#research">Nghiên cứu</a>
+        <a href="#team">Thành viên</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>DATABASE MANAGEMENT SYSTEM</h1>
+    <p>
+        PostgreSQL 18 và Oracle Database:
+        Nghiên cứu kiểm soát truy cập theo ngữ cảnh,
+        bảo vệ dữ liệu mức cột và tối ưu hóa truy vấn.
+    </p>
+    <a class="btn" href="#research">Khám phá dự án</a>
+</div>
+
+<section id="about">
+    <h2>Giới thiệu dự án</h2>
+    <p>
+        Website trình bày kết quả nghiên cứu và thực nghiệm
+        của nhóm 13 trong học phần Hệ quản trị cơ sở dữ liệu.
+        Dự án sử dụng PostgreSQL làm hệ quản trị cơ sở dữ liệu
+        chính và Oracle làm hệ quản trị đối chiếu.
+    </p>
+</section>
+
+<section id="research">
+    <h2>Nội dung nghiên cứu</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>PostgreSQL 18</h3>
+            <p>Giới thiệu kiến trúc, đặc điểm và cơ chế bảo mật dữ liệu.</p>
+        </div>
+
+        <div class="card">
+            <h3>Oracle Database</h3>
+            <p>Đối chiếu các cơ chế kiểm soát truy cập và bảo vệ dữ liệu.</p>
+        </div>
+
+        <div class="card">
+            <h3>Thực nghiệm</h3>
+            <p>Kiểm thử RLS, phân quyền mức cột và tối ưu hóa truy vấn.</p>
+        </div>
+    </div>
+</section>
+
+<section id="team">
+    <h2>Nhóm thực hiện</h2>
+    <p>Nhóm 13 – Học phần Hệ quản trị cơ sở dữ liệu.</p>
+    <p>Giảng viên hướng dẫn: [Tên giảng viên]</p>
+    <p>Trường: [Tên trường]</p>
+</section>
+
+<footer>
+    © 2026 DBMS Group 13 | PostgreSQL & Oracle Research
+</footer>
+
+</body>
+</html>
