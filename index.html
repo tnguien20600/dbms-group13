@@ -154,3 +154,5 @@ addEventListener("click",e=>{const t=e.target;if(t.closest("#nv")){menu();return
 let x0=0;addEventListener("touchstart",e=>x0=e.touches[0].clientX);addEventListener("touchend",e=>{if(e.target.closest("#nv,#mn"))return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)d<0?nx():pv()});
 addEventListener("resize",fit);fit();go((parseInt(location.hash.slice(1))||1)-1);
 </script></body></html>
+
+
